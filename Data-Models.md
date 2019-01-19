@@ -25,19 +25,20 @@ BTWifi-X,3A:35:FB:9D:92:9E,,-78,2412,1,WPA2-EAP,CCMP,Infrastructure,No,6/16/18 1
 
 ### 각 필드의 의미
 
-| Field        |  Value             | 
-|--------------|--------------------| 
-| Name         |  SSID              | 
-| Address      |  MAC 주소            | 
-| Company      |  (뭔지 잘 모르겠음)       | 
-| Signal Level |  신호 강도 (아마도 dB 단위) | 
-| Frequency    |  주파수 (MHz 단위로 보임)  | 
-| Channel      |  와이파이 채널           | 
-| Security     |  암호화 규격            | 
-| Cipher       |  ?                 | 
-| BSS Type     |  ?                 | 
-| WPS Support  |  ?                 | 
-| Time         |  데이터가 수집된 시간       | 
-| Longitude    |  경도                | 
-| Latitude     |  위도                | 
+| Field        |  Value             |  Type                   | 
+|--------------|--------------------|-------------------------| 
+| Name         |  SSID              |  `str`                  | 
+| Address      |  MAC 주소            |  `str` (or 48-bit blob) | 
+| Company      |  (뭔지 잘 모르겠음)       |  `str`                  | 
+| Signal Level |  신호 강도 (아마도 dB 단위) |  `int`                  | 
+| Frequency    |  주파수 (MHz 단위로 보임)  |  `int`                  | 
+| Channel      |  와이파이 채널           |  `int`                  | 
+| Security     |  암호화 규격            |  `enum` or `str`        | 
+| Cipher       |  ?                 |  `enum` or `str`        | 
+| BSS Type     |  ?                 |  `enum` or `str`        | 
+| WPS Support  |  ?                 |  `bool`                 | 
+| Time         |  데이터가 수집된 시간       |  `datetime`             | 
+| Longitude    |  경도                |  `float`                | 
+| Latitude     |  위도                |  `float`                | 
+
 
