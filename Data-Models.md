@@ -1,6 +1,3 @@
-Data Models
-===========
-
 [Recon Agent](https://github.com/suminb/recon-agent)가 준비되면 우리가 원하는 형식으로 데이터를 모을 수 있지만, 그 전까지는 [Wifi Collector](https://play.google.com/store/apps/details?id=net.nirsoft.wificollector&hl=en) 안드로이드 앱을 이용해서 데이터를 모을 계획이기 때문에 일단은 그들의 형식을 따르기로 합니다.
 
 데이터는 `.csv` 형식으로 수집되며, 다음과 같은 형식을 띄고 있습니다.
